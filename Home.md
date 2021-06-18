@@ -1,1 +1,1 @@
-Welcome to the LF.Project wiki!
+Welcome to the LF wiki!
